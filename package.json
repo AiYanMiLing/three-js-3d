@@ -1,8 +1,9 @@
 {
   "name": "three-js-3d-learning",
   "version": "1.0.0",
-  "description": "Three.js 3D图形学习项目",
+  "description": "Three.js 3D图形学习项目 - Vue3版本",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -14,14 +15,20 @@
     "3d",
     "webgl",
     "graphics",
-    "learning"
+    "learning",
+    "vue3"
   ],
   "author": "Your Name",
   "license": "MIT",
   "dependencies": {
+    "vue": "^3.3.0",
+    "vue-router": "^4.2.0",
+    "tdesign-vue-next": "^1.7.0",
+    "tdesign-icons-vue-next": "^0.2.0",
     "three": "^0.158.0"
   },
   "devDependencies": {
+    "@vitejs/plugin-vue": "^4.5.0",
     "vite": "^5.0.0",
     "http-server": "^14.1.1"
   }

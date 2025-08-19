@@ -7,7 +7,7 @@
 
 body {
     font-family: 'Arial', sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(90deg, #667eea 25%, #764ba2 75%);
     color: #333;
     overflow-x: hidden;
 }

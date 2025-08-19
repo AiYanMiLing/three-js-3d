@@ -1,43 +1,67 @@
-# Three.js 3D 图形学习项目
+# Three.js 3D 图形学习平台 - Vue3版本
 
-一个全面的Three.js学习项目，从基础概念到高级技术的完整学习路径。
+一个基于 Vue3 + TDesign + Three.js 构建的交互式3D图形学习平台，提供完整的学习路径和实时代码演示。
 
 ## 🚀 快速开始
 
 ### 安装依赖
 
 ```bash
+# 使用 npm
 npm install
+
+# 或使用 pnpm (推荐)
+pnpm install
 ```
 
 ### 开发模式
 
 ```bash
 npm run dev
+# 或
+pnpm run dev
 ```
 
-项目将在 `http://localhost:3000` 启动
+项目将在 `http://localhost:3000` 启动，并自动打开浏览器
 
 ### 构建项目
 
 ```bash
 npm run build
+# 或
+pnpm run build
 ```
 
 ## 📁 项目结构
 
 ```
 three-js-3d/
-├── index.html          # 主页面
-├── main.js             # 主要的Three.js场景代码
-├── style.css           # 样式文件
-├── vite.config.js      # Vite配置
-├── package.json        # 项目配置
-├── examples/           # 学习示例
-│   ├── 01-basic-scene/ # 基础场景
-│   ├── 02-materials-and-lighting/ # 材质与光照
-│   └── 03-geometries/  # 几何体
-└── README.md          # 本文件
+├── index.html              # HTML入口文件
+├── vite.config.js          # Vite配置
+├── package.json            # 项目依赖配置
+├── src/                    # 源代码目录
+│   ├── main.js            # Vue应用入口
+│   ├── App.vue            # 主应用组件
+│   ├── router/            # 路由配置
+│   │   └── index.js       # 路由定义
+│   ├── components/        # 通用组件
+│   │   └── SideNav.vue    # 侧边栏导航
+│   └── views/             # 页面组件
+│       ├── Home.vue       # 首页
+│       └── examples/      # 学习案例页面
+│           ├── BasicScene.vue          # 基础场景
+│           ├── Geometries.vue          # 几何体
+│           ├── MaterialsAndLighting.vue # 材质与光照
+│           ├── Animation.vue           # 动画系统
+│           ├── CameraControls.vue      # 相机控制
+│           ├── Textures.vue            # 纹理贴图
+│           ├── PostProcessing.vue      # 后处理效果
+│           ├── ModelLoading.vue        # 模型加载
+│           ├── Particles.vue           # 粒子系统
+│           ├── Physics.vue             # 物理引擎
+│           └── Shaders.vue             # 自定义着色器
+├── examples/               # 原始示例（保留）
+└── README.md              # 本文件
 ```
 
 ## 🎯 学习路径
@@ -415,13 +439,43 @@ loader.load('model.gltf', (gltf) => {
 
 ## 🎉 项目特色
 
-- ✨ 现代化的UI设计
-- 🎮 交互式控制面板
-- 📱 响应式布局，支持移动设备
-- 🔧 完整的开发环境配置
-- 📖 详细的学习指南和代码注释
-- 🎯 分阶段的学习路径
-- 💡 实用的示例代码
+- ✨ **Vue3 + TDesign**: 现代化的组件式开发体验
+- 🎮 **交互式侧边栏**: 清晰的导航结构，快速访问各个学习模块
+- 📱 **响应式布局**: 完美支持桌面和移动设备
+- 🔧 **完整开发环境**: Vite + Vue3 的快速开发体验
+- 📖 **详细学习指南**: 每个模块都有详细的代码示例和理论说明
+- 🎯 **分阶段学习**: 从基础到高级的完整学习路径
+- 💡 **实时代码演示**: 所有效果都可以实时预览和交互
+- 📊 **学习进度跟踪**: 自动记录学习进度，激励持续学习
+
+## 🏗️ 技术栈
+
+- **前端框架**: Vue 3 (Composition API)
+- **UI组件库**: TDesign Vue Next
+- **3D图形库**: Three.js
+- **构建工具**: Vite
+- **路由管理**: Vue Router 4
+- **开发语言**: JavaScript (ES6+)
+
+## 🎯 新功能特色
+
+### 🧭 智能侧边栏导航
+- 分类清晰的学习模块
+- 实时显示学习进度
+- 自动记录访问过的章节
+- 支持快速搜索定位
+
+### 🎨 现代化界面设计
+- 基于 TDesign 的专业UI组件
+- 渐变背景和毛玻璃效果
+- 流畅的动画过渡
+- 暗色主题的侧边栏
+
+### 📊 学习进度管理
+- 自动跟踪学习进度
+- 本地存储学习记录
+- 可视化进度展示
+- 激励完成所有模块
 
 ## 📄 许可证
 
